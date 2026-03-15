@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+pip-wheel-metadata/
+*.log
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+.virtualenv/
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyInstaller
+*.spec
+
+# mypy
+.mypy_cache/
+
+# pytest
+.cache/
+
+# coverage
+htmlcov/
+.coverage
+.coverage.*
+
+# tox
+.tox/
+
+# Django stuff
+*.sqlite3
+db.sqlite3
+
+# Other
+*.DS_Store
+*.idea/
+*.sublime-project
+*.sublime-workspace
